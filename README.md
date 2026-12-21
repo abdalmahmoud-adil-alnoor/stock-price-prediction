@@ -1,2 +1,24 @@
-# stock-price-prediction
-Stock price prediction with backtest evaluation (actual vs predicted) — project archive and documentation.
+# Stock Price Prediction
+
+A machine-learning / time-series project for predicting stock prices, evaluated with a backtest comparing actual versus predicted prices.
+
+## Contents
+
+- `stock-price-prediction.zip` — the complete project archive. Download and extract it to access the project files.
+- `README.md` — this documentation.
+
+## Approach
+
+- Prepare historical price data for modelling.
+- Train a prediction model on past prices/features.
+- Backtest the model and compare actual vs predicted prices visually and quantitatively.
+
+## How to use
+
+1. Download `stock-price-prediction.zip` from this repository.
+2. Extract the archive.
+3. Follow the files/notebooks inside the extracted project to reproduce the workflow.
+
+## Notes
+
+For education and portfolio demonstration only. Not financial advice.
