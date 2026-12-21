@@ -2,9 +2,14 @@
 
 A machine-learning / time-series project for predicting stock prices, evaluated with a backtest comparing actual versus predicted prices.
 
+## Results image
+
+![Backtest actual vs predicted](backtest-actual-vs-predicted.png)
+
 ## Contents
 
 - `stock-price-prediction.zip` — the complete project archive. Download and extract it to access the project files.
+- `backtest-actual-vs-predicted.png` — results image shown above.
 - `README.md` — this documentation.
 
 ## Approach
