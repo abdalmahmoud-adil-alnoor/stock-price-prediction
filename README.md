@@ -27,3 +27,7 @@ A machine-learning / time-series project for predicting stock prices, evaluated 
 ## Notes
 
 For education and portfolio demonstration only. Not financial advice.
+
+## Portfolio
+
+Project page: [Stock Price Prediction by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/stock-price-prediction/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/stock-price-prediction/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
