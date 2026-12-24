@@ -1,0 +1,66 @@
+{
+  "data": "synthetic OHLCV, not a real ticker",
+  "seed": 42,
+  "rows": 1500,
+  "start_date": "2019-01-02",
+  "end_date": "2024-10-01",
+  "train_rows": 1160,
+  "test_rows": 290,
+  "test_start_date": "2023-08-22",
+  "test_end_date": "2024-09-30",
+  "target": "next trading day log return, rebuilt as next close",
+  "metrics": {
+    "model": {
+      "mae": 0.369174856591752,
+      "rmse": 0.4766279736078692,
+      "mape_percent": 0.9008783879508251,
+      "directional_accuracy": 0.5172413793103449
+    },
+    "naive_baseline": {
+      "mae": 0.3670689655172415,
+      "rmse": 0.47228169560125877,
+      "mape_percent": 0.8952270799941872,
+      "directional_accuracy": 0.006896551724137931
+    },
+    "sma5_baseline": {
+      "mae": 0.5335655172413798,
+      "rmse": 0.6702715764575562,
+      "mape_percent": 1.2912753038024063,
+      "directional_accuracy": 0.4896551724137931
+    }
+  },
+  "top_features": [
+    {
+      "feature": "close_to_sma_5",
+      "importance": 0.007227027367712679
+    },
+    {
+      "feature": "return_lag_1",
+      "importance": 0.002988140592394295
+    },
+    {
+      "feature": "rolling_mean_return_10",
+      "importance": 0.0028739140921076435
+    },
+    {
+      "feature": "return_lag_2",
+      "importance": 0.0017951169898396736
+    },
+    {
+      "feature": "close_to_sma_50",
+      "importance": 0.0016771755681881829
+    },
+    {
+      "feature": "rolling_std_return_10",
+      "importance": 0.0016454853158358596
+    },
+    {
+      "feature": "volume_to_mean_20",
+      "importance": 0.000602438523559723
+    },
+    {
+      "feature": "return_lag_5",
+      "importance": 0.00034491196171724246
+    }
+  ]
+}
